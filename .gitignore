@@ -1,0 +1,17 @@
+# Visual Studio
+.vs/
+
+# Build
+x64/
+Debug/
+Release/
+
+# Binaires
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+
+# Fichiers utilisateur VS
+*.vcxproj.user
