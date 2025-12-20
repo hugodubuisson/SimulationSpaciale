@@ -123,7 +123,16 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="editor.c" />
     <ClCompile Include="main.c" />
+    <ClCompile Include="render.c" />
+    <ClCompile Include="sim.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="config.h" />
+    <ClInclude Include="editor.h" />
+    <ClInclude Include="render.h" />
+    <ClInclude Include="sim.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
